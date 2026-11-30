@@ -6,12 +6,12 @@ The independent local campaign used the scientific source checkout `e3bc30027b6b
 
 ## Numerical comparison
 
-| Gate | Tables | Matched | Numeric metrics | Outside tolerance |
+| Experiment group | Tables | Matched | Numeric metrics | Outside tolerance |
 |---|---|---:|---:|---:|
-| A | 04 | 55 | 63 | 8 |
-| B | 05–10, 12 | 215 | 361 | 146 |
-| C | 11, 13–21 | 463 | 565 | 102 |
-| D | 22–24 | 134 | 135 | 1 |
+| Primary paired comparison | 04 | 55 | 63 | 8 |
+| Main benchmarks | 05–10, 12 | 215 | 361 | 146 |
+| Supplemental diagnostics | 11, 13–21 | 463 | 565 | 102 |
+| Laboratory-related benchmarks | 22–24 | 134 | 135 | 1 |
 | Total | 04–24 | 867 | 1124 | 257 |
 
 All 21 experimental tables executed and compared; Tables 14, 22 and 23 passed strict NUMERIC_MATCH. Twenty timing metrics excluded from numeric counts. The comparator and printed-precision tolerance remain unchanged. This count is descriptive, not an independent-sample statistical measure or scientific accuracy score. The campaign does not establish full historical numerical equivalence.
@@ -28,6 +28,6 @@ All 29 figures inventoried: 3 conceptual, 26 numerical regenerated, none blocked
 
 ## Environment and release status
 
-Current local environment reported Python 3.10.22, NumPy 1.26.4, pandas 2.3.3, Matplotlib 3.7.5, scikit-learn 1.6.1, PyTorch 2.6.0+cpu, PyWavelets 1.4.1, SciPy 1.15.3, openpyxl 3.1.5, Linux x86_64, CPU, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1. The complete local package snapshot has since been recovered: 33 exact package versions in requirements-release-cpu.txt; fresh-install CI passed, with exact version match in both jobs. See RELEASE_ENVIRONMENT.md. This is not the recovered historical environment or a wheel-hash lock. Technical CI 46035970271 and synthetic CI 46035970154 passed at infrastructure commit. No new field training required on present evidence. Fresh-install CI at 19991fc6b4de320b2c7d745bdd0782fd58ab46d9 passed in both jobs: [technical 46042013857](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013857) (116 static, 177 total technical checks, 124 adapter checks and figure regression), [synthetic 46042013860](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013860) (2 benchmarks, 28 method cells). Both reported VERSION_MATCH (33/33 distributions) and pip check passed. Release merge/tag not yet performed.
+Current local environment reported Python 3.10.22, NumPy 1.26.4, pandas 2.3.3, Matplotlib 3.7.5, scikit-learn 1.6.1, PyTorch 2.6.0+cpu, PyWavelets 1.4.1, SciPy 1.15.3, openpyxl 3.1.5, Linux x86_64, CPU, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1. The complete local package snapshot has since been recovered: 33 exact package versions in requirements-release-cpu.txt; fresh-install CI passed, with exact version match in both jobs. See RELEASE_ENVIRONMENT.md. This is not the recovered historical environment or a wheel-hash lock. Technical CI 46035970271 and synthetic CI 46035970154 passed at infrastructure commit. No new field training required on present evidence. Fresh-install CI at 19991fc6b4de320b2c7d745bdd0782fd58ab46d9 passed in both jobs: [technical 46042013857](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013857) (116 static, 177 total technical checks, 124 adapter checks and figure regression), [synthetic 46042013860](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013860) (2 benchmarks, 28 method cells). Both reported VERSION_MATCH (33/33 distributions) and pip check passed. The scientific release was subsequently published.
 
-Detailed evidence: [Gate A](FIELD_GATE_A_AUDIT.md), [Gate B](FIELD_GATE_B_AUDIT.md), [Gate C](FIELD_GATE_C_AUDIT.md), [Gate D](FIELD_GATE_D_AUDIT.md), [Gate E](FIELD_GATE_E_AUDIT.md), [machine-readable manifest](SOURCE_MANIFEST.json).
+See [Experiments](EXPERIMENTS.md), [reproduction procedure](REPRODUCIBILITY.md), and [result normalization](RESULT_NORMALIZATION.md) for protocols and commands. Reference values and their provenance remain in ../reference_results/.

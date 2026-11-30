@@ -4,7 +4,7 @@ Conditional Latent-Prior Compressed Sensing with Generative Models (CLP-CSGM) fo
 
 Code accompanying the manuscript *Conditional Latent-Prior Generative Compressed Sensing for Petrophysical Target-Log Reconstruction*. This repository is distributed under the [MIT License](LICENSE).
 
-**Validation status:** all 21 experimental tables (04–24) were independently executed locally by the author, and all 26 numerical figures regenerated. Scientific conclusions were preserved with documented exceptions in numerical magnitudes and seed counts: 867/1124 metrics agree within the original published-precision tolerance, three tables fully match, and two targeted repeatability checks were exact in the tested environment. This is partial numerical agreement, not complete historical numerical equivalence. See the [field reproducibility report](docs/FIELD_REPRODUCIBILITY_REPORT.md). No field datasets or trained models are distributed here. The exact package-version snapshot is available; fresh-install validation passed in both the [technical](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013857) and [synthetic](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013860) CI jobs.
+**Validation status:** all 21 experimental tables (04–24) were independently executed locally by the author, and all 26 numerical figures regenerated. Scientific conclusions were preserved with documented exceptions in numerical magnitudes and seed counts: 867/1124 metrics agree within the original published-precision tolerance, three tables fully match, and two targeted repeatability checks were exact in the tested environment. The numerical differences and limitations are documented in the reproducibility report; complete historical numerical equivalence was not established. See the [field reproducibility report](docs/FIELD_REPRODUCIBILITY_REPORT.md). No field datasets or trained models are distributed here. The exact package-version snapshot is available; fresh-install validation passed in both the [technical](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013857) and [synthetic](https://github.com/romulobrito/CLP--CSGM/actions/runs/46042013860) CI jobs.
 
 ## Method
 
@@ -59,7 +59,7 @@ The primary comparison uses seeds 7,23,41,13,29,31,37,43,47,53; the wider method
 | sir_cs_benchmark_multi_well_vc.py; sir_cs_benchmark_real_well_direct_ub.py | Benchmark entry points |
 | sir_cs_benchmark_direct_ub.py; sir_cs_pipeline_optimized.py; sir_cs_pipeline.py | Shared experimental infrastructure |
 | scripts/ | Experiment drivers, aggregation, figures and synthetic smoke |
-| docs/ | Protocols, experiment map, data requirements and provenance |
+| docs/ | Experimental protocols, data requirements and reproducibility guidance |
 
 Historical module names are retained for compatibility. For CLP-CSGM benchmarks use --run-csgm-m2 and --no-lfista. Generated outputs belong under outputs/ and are not committed.
 
@@ -71,9 +71,8 @@ Historical module names are retained for compatibility. For CLP-CSGM benchmarks 
 - [Field reproducibility report](docs/FIELD_REPRODUCIBILITY_REPORT.md)
 - [Recorded CPU environment and installation](docs/RELEASE_ENVIRONMENT.md)
 - [Result dependency map](docs/RESULT_DEPENDENCIES.md)
-- [Source transfer manifest](docs/SOURCE_MANIFEST.json)
-- [Frozen experimental protocols](docs/protocols/)
+- [Numerical result normalization](docs/RESULT_NORMALIZATION.md)
 
 ## Scientific release and citation
 
-The archived experimental version is [CLP-CSGM v1.0.0 — Scientific Reproducibility Release](https://github.com/romulobrito/CLP--CSGM/releases/tag/v1.0.0), corresponding to commit [`19aa736c62f36f259c611eb9cc5a841c48dc7ac7`](https://github.com/romulobrito/CLP--CSGM/tree/19aa736c62f36f259c611eb9cc5a841c48dc7ac7). Use this version to reproduce the manuscript experiments. Cite the manuscript, the versioned software release and the corresponding source-data publications when using this code. Bibliographic publication metadata will be added when available.
+The archived experimental version is [CLP-CSGM v1.0.0 — Scientific Reproducibility Release](https://github.com/romulobrito/CLP--CSGM/releases/tag/v1.0.0), with original scientific snapshot `19aa736c62f36f259c611eb9cc5a841c48dc7ac7`. Use the release tag to reproduce the manuscript experiments. The public documentation has been consolidated without changing the scientific implementation, experimental scripts, reference results or pinned environment. Cite the manuscript, the versioned software release and the corresponding source-data publications when using this code. Bibliographic publication metadata will be added when available.

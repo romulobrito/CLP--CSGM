@@ -1,6 +1,6 @@
-# Result dependency map (RELEASE-03b)
+# Result dependency map
 
-The historical checkpoint contains **five-channel** configurations (GR included, p_input=320) at the legacy Ridge ablation run paths. The historical R3-M06 provenance explicitly distinguishes those from four-channel local summaries (p_input=256). Never copy or silently reuse the legacy m2_grid outputs. The regenerated bundle is explicitly labeled local_regeneration_not_historical.
+The historical checkpoint contains **five-channel** configurations (GR included, p_input=320) at the legacy Ridge ablation run paths. The source provenance explicitly distinguishes those from four-channel local summaries (p_input=256). Never copy or silently reuse the legacy m2_grid outputs. The regenerated bundle is explicitly labeled local_regeneration_not_historical.
 
 | Manuscript evidence | Producer | Consumer |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ The historical checkpoint contains **five-channel** configurations (GR included,
 | Fig. 6 (three seeds, five methods) | run_reproduce_clp_csgm.sh: three Ridge ablation runs | build_regenerated_figure_inputs.py; plot_r3m06_manuscript_figures.py |
 | Figs. 8, 24 (step 16, seed 7, rho 0.20) | run_regenerate_figure_inputs.sh: dedicated single-cell run | depth_profile_test_block.npz; plot_r3m06_manuscript_figures.py |
 | Tables 7–10 | main driver: separate Ridge/MLP runs | ablation and controlled-prior aggregators |
-| Appendix B.8/B.10/B.11 | corresponding four revision launchers | paired aggregators |
+| Appendix B.8/B.10/B.11 | corresponding supplemental launchers | paired aggregators |
 | Appendix B.12 | omega placement offset-zero runs; simple baselines; noise sweep; seven-candidate smoothing and affine audit | respective plotting scripts |
 | Appendix B.7, Table 13 / Fig. 20 | run_b7_gr_embargo.py | local table13.csv and figure20.png |
 | Appendix E depth-index overlap | audit_861_depth_indices.py | local index-only diagnostic (no laboratory values) |
@@ -17,4 +17,4 @@ From the repository root, with authorized inputs, run the main driver. It invoke
 
 The legacy paper/uncertainty utilities now consume checked three-seed summaries, with distinct filenames for the older cross-well figures and paired tables. They can be invoked separately from the final figure driver. Their outputs must not replace the ten-seed Table 4. The raw profile and all generated results remain ignored local artifacts. No historical field data or result files are copied into Git.
 
-Status: Gates A–E/E.1 completed. All 26 numerical figures were regenerated; full historical numerical agreement was not established. Historical uniform_mean overlap and profile selections were confirmed in the author local audit. The schema-2 regenerated bundle verifies recorded Omega and measurement seed evidence without editing original configs. See FIELD_GATE_E_AUDIT.md and FIELD_REPRODUCIBILITY_REPORT.md.
+Status: field comparison and figure regeneration completed. All 26 numerical figures were regenerated; full historical numerical agreement was not established. Historical uniform_mean overlap and profile selections were confirmed in the author local audit. The schema-2 regenerated bundle verifies recorded Omega and measurement seed evidence without editing original configs. See FIELD_REPRODUCIBILITY_REPORT.md.
